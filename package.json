@@ -9,7 +9,7 @@
         "lhci:desktop": "lhci autorun --config=./.lighthouserc.desktop.cjs"
     },
     "devDependencies": {
-        "@lhci/cli": "^0.15.1",
+        "@lhci/cli": "^0.17.0",
         "axios": "^1.11.0",
         "concurrently": "^9.0.1",
         "laravel-vite-plugin": "^2.0.0",
